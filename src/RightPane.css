@@ -1,0 +1,25 @@
+.RightPane {
+    grid-template-rows: auto 1fr auto;  
+
+    .conversation-header {
+        display: flex; 
+        gap: 16px;
+        padding-inline: 16px; 
+        align-items: center;
+    }
+
+    .messages {
+        overflow-y: auto; 
+        padding: 8px; 
+        justify-items: start; 
+        align-content: start; 
+        gap: 8px;
+        grid-template-rows: auto; 
+    }
+
+    @media (min-width: 650px) {
+        button {
+            display: none;
+        }
+    }
+}

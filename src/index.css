@@ -1,0 +1,121 @@
+html {
+    font-family: var(--html-font-family);
+    /*Font*/
+    font-size: var(--html-font-size);
+    /*Font mérete (16px=12pt)*/
+    line-height: var(--html-line-height);
+    /*Sormagasság, 16px*1.5=24px, tipikus mostanában*/
+    background: var(--html-background);
+    /*Sötét téma sötét háttérrel*/
+    color: var(--html-color);
+    /*Sötét téma fehér betűkkel*/
+}
+
+html,
+body,
+div {
+    margin: 0;
+    /* CSS reset */
+    padding: 0;
+    /* CSS reset */
+    display: grid;
+    /* grid-re állunk át mindenhol */
+    grid: minmax(0, 1fr) / minmax(0, 1fr);
+    /* Az egyetlen gyerek szülő méretű */
+}
+
+body {
+    min-height: 100vh;
+    /* ablak méretű */
+    max-height: 100vh;
+    /* ablak méretű */
+}
+
+input,
+button,
+a {
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    border: 0;
+}
+
+a:visited {
+    color: #0074d9;
+}
+
+/* Placeholder color for input fields */
+input::placeholder {
+    color: var(--htmpl-input-color);
+    opacity: 0.6;
+}
+
+/* ne legyen kerete a buttonnak és az inputnak */
+input,
+button {
+    color: var(--htmpl-input-color);
+}
+
+input {
+    background: black;
+    border-radius: 3px;
+
+    /* Sötét téma */
+}
+
+
+
+
+button {
+    padding: 8px 16px;
+    /* Tágas */
+    background: #2ae;
+    /* Sötét téma */
+    font-weight: 600;
+    /* Bold */
+    border-radius: 7px;
+    /* Lekerekített */
+    box-shadow: 1px 2px 10px black;
+    /* Árnyék */
+    transition: all 145ms ease-out;
+
+    /* Átmenet az árnyékra és színre, ami változik */
+    &:hover {
+        background: #3cf;
+        /* Megváltoztatja a színét, ha fölé visszük az egeret */
+        box-shadow: 2px 5px 20px black;
+        /* Nagyobb árnyék, ha kiemelkedik */
+    }
+
+    &:active {
+        box-shadow: none;
+        /* Lenyomva nincs árnyék */
+        background: #17b;
+        /* Megváltoztatja a színét, ha aktiváljuk (lenyomjuk) */
+    }
+}
+
+:root {
+    --html-font-family: 'Segoe UI', sans-serif;
+    --html-font-size: 16px;
+    --html-background: #333336;
+    --html-line-height: 1.5;
+    --html-color: white;
+    --htmpl-input-color: white;
+    /* ide jön minden más szín, méret, betűtípus, … */
+}
+
+.theme-light {
+    --html-background: white;
+    --html-color: #333336;
+    --htmpl-input-color: white;
+    /* mindent CSS változót írjunk felül itt, ami ebben a témában más */
+}
+
+.material-symbols-outlined {
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+}

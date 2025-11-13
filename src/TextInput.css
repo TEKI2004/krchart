@@ -1,0 +1,7 @@
+.TextInput{
+    width: 100%;
+    input {
+        padding: 12px;
+        flex: 1;
+    }
+}
